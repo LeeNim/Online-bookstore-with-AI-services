@@ -1,0 +1,512 @@
+[
+    {
+        "ID": 1,
+        "Name": "Bantam",
+        "Phone": "1000000001",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 2,
+        "Name": "Simon and Schuster",
+        "Phone": "1000000002",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 3,
+        "Name": "Schocken",
+        "Phone": "1000000003",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 4,
+        "Name": "Penguin UK",
+        "Phone": "1000000004",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 5,
+        "Name": "anboco",
+        "Phone": "1000000005",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 6,
+        "Name": "Glagoslav Publications",
+        "Phone": "1000000006",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 7,
+        "Name": "Bantam Classics",
+        "Phone": "1000000007",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 8,
+        "Name": "\ud14c\ub9c8\uc5ec\ud589\uc2e0\ubb38 TTN Theme Travel News Korea",
+        "Phone": "1000000008",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 9,
+        "Name": "Faber & Faber",
+        "Phone": "1000000009",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 10,
+        "Name": "Open Road Media",
+        "Phone": "1000000010",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 11,
+        "Name": "Xist Publishing",
+        "Phone": "1000000011",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 12,
+        "Name": "Lebooks Editora",
+        "Phone": "1000000012",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 13,
+        "Name": "Diamond Pocket Books Pvt Ltd",
+        "Phone": "1000000013",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 14,
+        "Name": "Noura Books",
+        "Phone": "1000000014",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 15,
+        "Name": "Penguin",
+        "Phone": "1000000015",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 16,
+        "Name": "SAGE Publications",
+        "Phone": "1000000016",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 17,
+        "Name": "Hachette UK",
+        "Phone": "1000000017",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 18,
+        "Name": "John Wiley & Sons",
+        "Phone": "1000000018",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 19,
+        "Name": "Routledge",
+        "Phone": "1000000019",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 20,
+        "Name": "Springer",
+        "Phone": "1000000020",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 21,
+        "Name": "Courier Corporation",
+        "Phone": "1000000021",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 22,
+        "Name": "Macmillan",
+        "Phone": "1000000022",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 23,
+        "Name": "Elsevier",
+        "Phone": "1000000023",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 24,
+        "Name": "Berghahn Books",
+        "Phone": "1000000024",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 25,
+        "Name": "Univ of California Press",
+        "Phone": "1000000025",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 26,
+        "Name": "Naval Institute Press",
+        "Phone": "1000000026",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 27,
+        "Name": "Oxford University Press",
+        "Phone": "1000000027",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 28,
+        "Name": "Central European University Press",
+        "Phone": "1000000028",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 29,
+        "Name": "Rowman & Littlefield",
+        "Phone": "1000000029",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 30,
+        "Name": "Susquehanna University Press",
+        "Phone": "1000000030",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 31,
+        "Name": "Courier Dover Publications",
+        "Phone": "1000000031",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 32,
+        "Name": "Duke University Press",
+        "Phone": "1000000032",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 33,
+        "Name": "Random House",
+        "Phone": "1000000033",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 34,
+        "Name": "\u53f3\u7070\u6587\u5316\u50b3\u64ad\u6709\u9650\u516c\u53f8\u53ef\u63d0\u4f9b\u4e0b\u8f09\u5217\u5370",
+        "Phone": "1000000034",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 35,
+        "Name": "Amber Books Ltd",
+        "Phone": "1000000035",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 36,
+        "Name": "CP Publishing",
+        "Phone": "1000000036",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 37,
+        "Name": "A&amp;C Black",
+        "Phone": "1000000037",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 38,
+        "Name": "University of Chicago Press",
+        "Phone": "1000000038",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 39,
+        "Name": "The Floating Press",
+        "Phone": "1000000039",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 40,
+        "Name": "Modern Library",
+        "Phone": "1000000040",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 41,
+        "Name": "Cambridge University Press",
+        "Phone": "1000000041",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 42,
+        "Name": "Indiana University Press",
+        "Phone": "1000000042",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 43,
+        "Name": "Amsterdam University Press",
+        "Phone": "1000000043",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 44,
+        "Name": "Springer Science & Business Media",
+        "Phone": "1000000044",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 45,
+        "Name": "Springer Nature",
+        "Phone": "1000000045",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 46,
+        "Name": "IAP",
+        "Phone": "1000000046",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 47,
+        "Name": "Addison-Wesley Professional",
+        "Phone": "1000000047",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 48,
+        "Name": "\"O'Reilly Media, Inc.\"",
+        "Phone": "1000000048",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 49,
+        "Name": "CRC Press",
+        "Phone": "1000000049",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 50,
+        "Name": "Microsoft Press",
+        "Phone": "1000000050",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 51,
+        "Name": "Addison-Wesley",
+        "Phone": "1000000051",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 52,
+        "Name": "MIT Press",
+        "Phone": "1000000052",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 53,
+        "Name": "Pearson Education",
+        "Phone": "1000000053",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 54,
+        "Name": "Guilford Press",
+        "Phone": "1000000054",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 55,
+        "Name": "University Press of America",
+        "Phone": "1000000055",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 56,
+        "Name": "Taylor & Francis",
+        "Phone": "1000000056",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 57,
+        "Name": "Wipf and Stock Publishers",
+        "Phone": "1000000057",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 58,
+        "Name": "Jessica Kingsley Publishers",
+        "Phone": "1000000058",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 59,
+        "Name": "Paulist Press",
+        "Phone": "1000000059",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 60,
+        "Name": "Chalice Press",
+        "Phone": "1000000060",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 61,
+        "Name": "Springer Publishing Company",
+        "Phone": "1000000061",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 62,
+        "Name": "Wm. B. Eerdmans Publishing",
+        "Phone": "1000000062",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 63,
+        "Name": "Guilford Publications",
+        "Phone": "1000000063",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 64,
+        "Name": "Bloomsbury Publishing USA",
+        "Phone": "1000000064",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 65,
+        "Name": "Harvard University Press",
+        "Phone": "1000000065",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 66,
+        "Name": "Princeton University Press",
+        "Phone": "1000000066",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 67,
+        "Name": "Chelsea Green Publishing",
+        "Phone": "1000000067",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 68,
+        "Name": "Ten Speed Press",
+        "Phone": "1000000068",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 69,
+        "Name": "Reaktion Books",
+        "Phone": "1000000069",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 70,
+        "Name": "Skyhorse",
+        "Phone": "1000000070",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 71,
+        "Name": "Victory Belt Publishing",
+        "Phone": "1000000071",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 72,
+        "Name": "Phoemixx Classics Ebooks",
+        "Phone": "1000000072",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 73,
+        "Name": "Bloomsbury Publishing",
+        "Phone": "1000000073",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 74,
+        "Name": "Mango Media Inc.",
+        "Phone": "1000000074",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 75,
+        "Name": "Chronicle Books",
+        "Phone": "1000000075",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 76,
+        "Name": "New York Review of Books",
+        "Phone": "1000000076",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 77,
+        "Name": "North Point Press",
+        "Phone": "1000000077",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 78,
+        "Name": "First Avenue Editions \u2122",
+        "Phone": "1000000078",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 79,
+        "Name": "HarperCollins",
+        "Phone": "1000000079",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 80,
+        "Name": "Andrews McMeel Publishing",
+        "Phone": "1000000080",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 81,
+        "Name": "e-artnow",
+        "Phone": "1000000081",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 82,
+        "Name": "Good Press",
+        "Phone": "1000000082",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 83,
+        "Name": "Cosimo, Inc.",
+        "Phone": "1000000083",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 84,
+        "Name": "Edward Elgar Publishing",
+        "Phone": "1000000084",
+        "Address": "Not yet updated"
+    },
+    {
+        "ID": 85,
+        "Name": "NYU Press",
+        "Phone": "1000000085",
+        "Address": "Not yet updated"
+    }
+]

@@ -1,0 +1,114 @@
+[
+    {
+        "ID": 1,
+        "Name": "Fiction"
+    },
+    {
+        "ID": 2,
+        "Name": "Juvenile Fiction"
+    },
+    {
+        "ID": 3,
+        "Name": "Psychology"
+    },
+    {
+        "ID": 4,
+        "Name": "Biography & Autobiography"
+    },
+    {
+        "ID": 5,
+        "Name": "Science"
+    },
+    {
+        "ID": 6,
+        "Name": "Technology & Engineering"
+    },
+    {
+        "ID": 7,
+        "Name": "Business & Economics"
+    },
+    {
+        "ID": 8,
+        "Name": "Literary Criticism"
+    },
+    {
+        "ID": 9,
+        "Name": "Social Science"
+    },
+    {
+        "ID": 10,
+        "Name": "History"
+    },
+    {
+        "ID": 11,
+        "Name": "Religion"
+    },
+    {
+        "ID": 12,
+        "Name": "Philosophy"
+    },
+    {
+        "ID": 13,
+        "Name": "Electronic books"
+    },
+    {
+        "ID": 14,
+        "Name": "Computers"
+    },
+    {
+        "ID": 15,
+        "Name": "Family & Relationships"
+    },
+    {
+        "ID": 16,
+        "Name": "Medical"
+    },
+    {
+        "ID": 17,
+        "Name": "Education"
+    },
+    {
+        "ID": 18,
+        "Name": "Performing Arts"
+    },
+    {
+        "ID": 19,
+        "Name": "Language Arts & Disciplines"
+    },
+    {
+        "ID": 20,
+        "Name": "Mathematics"
+    },
+    {
+        "ID": 21,
+        "Name": "Games & Activities"
+    },
+    {
+        "ID": 22,
+        "Name": "Cooking"
+    },
+    {
+        "ID": 23,
+        "Name": "Health & Fitness"
+    },
+    {
+        "ID": 24,
+        "Name": "Poetry"
+    },
+    {
+        "ID": 25,
+        "Name": "Drama"
+    },
+    {
+        "ID": 26,
+        "Name": "Art"
+    },
+    {
+        "ID": 27,
+        "Name": "Political Science"
+    },
+    {
+        "ID": 28,
+        "Name": "Law"
+    }
+]

@@ -1,0 +1,902 @@
+[
+    {
+        "cusid": 1,
+        "email": "user1@example.com",
+        "cusname": "Customer 1",
+        "roles": "Customer",
+        "phone": "08325440001",
+        "address": "Address 1",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 2,
+        "email": "user2@example.com",
+        "cusname": "Customer 2",
+        "roles": "Customer",
+        "phone": "08325440002",
+        "address": "Address 2",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 3,
+        "email": "user3@example.com",
+        "cusname": "Customer 3",
+        "roles": "Customer",
+        "phone": "08325440003",
+        "address": "Address 3",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 4,
+        "email": "user4@example.com",
+        "cusname": "Customer 4",
+        "roles": "Customer",
+        "phone": "08325440004",
+        "address": "Address 4",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 5,
+        "email": "user5@example.com",
+        "cusname": "Customer 5",
+        "roles": "Customer",
+        "phone": "08325440005",
+        "address": "Address 5",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 6,
+        "email": "user6@example.com",
+        "cusname": "Customer 6",
+        "roles": "Customer",
+        "phone": "08325440006",
+        "address": "Address 6",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 7,
+        "email": "user7@example.com",
+        "cusname": "Customer 7",
+        "roles": "Customer",
+        "phone": "08325440007",
+        "address": "Address 7",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 8,
+        "email": "user8@example.com",
+        "cusname": "Customer 8",
+        "roles": "Customer",
+        "phone": "08325440008",
+        "address": "Address 8",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 9,
+        "email": "user9@example.com",
+        "cusname": "Customer 9",
+        "roles": "Customer",
+        "phone": "08325440009",
+        "address": "Address 9",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 10,
+        "email": "user10@example.com",
+        "cusname": "Customer 10",
+        "roles": "Customer",
+        "phone": "08325440010",
+        "address": "Address 10",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 11,
+        "email": "user11@example.com",
+        "cusname": "Customer 11",
+        "roles": "Customer",
+        "phone": "08325440011",
+        "address": "Address 11",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 12,
+        "email": "user12@example.com",
+        "cusname": "Customer 12",
+        "roles": "Customer",
+        "phone": "08325440012",
+        "address": "Address 12",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 13,
+        "email": "user13@example.com",
+        "cusname": "Customer 13",
+        "roles": "Customer",
+        "phone": "08325440013",
+        "address": "Address 13",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 14,
+        "email": "user14@example.com",
+        "cusname": "Customer 14",
+        "roles": "Customer",
+        "phone": "08325440014",
+        "address": "Address 14",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 15,
+        "email": "user15@example.com",
+        "cusname": "Customer 15",
+        "roles": "Customer",
+        "phone": "08325440015",
+        "address": "Address 15",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 16,
+        "email": "user16@example.com",
+        "cusname": "Customer 16",
+        "roles": "Customer",
+        "phone": "08325440016",
+        "address": "Address 16",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 17,
+        "email": "user17@example.com",
+        "cusname": "Customer 17",
+        "roles": "Customer",
+        "phone": "08325440017",
+        "address": "Address 17",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 18,
+        "email": "user18@example.com",
+        "cusname": "Customer 18",
+        "roles": "Customer",
+        "phone": "08325440018",
+        "address": "Address 18",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 19,
+        "email": "user19@example.com",
+        "cusname": "Customer 19",
+        "roles": "Customer",
+        "phone": "08325440019",
+        "address": "Address 19",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 20,
+        "email": "user20@example.com",
+        "cusname": "Customer 20",
+        "roles": "Customer",
+        "phone": "08325440020",
+        "address": "Address 20",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 21,
+        "email": "user21@example.com",
+        "cusname": "Customer 21",
+        "roles": "Customer",
+        "phone": "08325440021",
+        "address": "Address 21",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 22,
+        "email": "user22@example.com",
+        "cusname": "Customer 22",
+        "roles": "Customer",
+        "phone": "08325440022",
+        "address": "Address 22",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 23,
+        "email": "user23@example.com",
+        "cusname": "Customer 23",
+        "roles": "Customer",
+        "phone": "08325440023",
+        "address": "Address 23",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 24,
+        "email": "user24@example.com",
+        "cusname": "Customer 24",
+        "roles": "Customer",
+        "phone": "08325440024",
+        "address": "Address 24",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 25,
+        "email": "user25@example.com",
+        "cusname": "Customer 25",
+        "roles": "Customer",
+        "phone": "08325440025",
+        "address": "Address 25",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 26,
+        "email": "user26@example.com",
+        "cusname": "Customer 26",
+        "roles": "Customer",
+        "phone": "08325440026",
+        "address": "Address 26",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 27,
+        "email": "user27@example.com",
+        "cusname": "Customer 27",
+        "roles": "Customer",
+        "phone": "08325440027",
+        "address": "Address 27",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 28,
+        "email": "user28@example.com",
+        "cusname": "Customer 28",
+        "roles": "Customer",
+        "phone": "08325440028",
+        "address": "Address 28",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 29,
+        "email": "user29@example.com",
+        "cusname": "Customer 29",
+        "roles": "Customer",
+        "phone": "08325440029",
+        "address": "Address 29",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 30,
+        "email": "user30@example.com",
+        "cusname": "Customer 30",
+        "roles": "Customer",
+        "phone": "08325440030",
+        "address": "Address 30",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 31,
+        "email": "user31@example.com",
+        "cusname": "Customer 31",
+        "roles": "Customer",
+        "phone": "08325440031",
+        "address": "Address 31",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 32,
+        "email": "user32@example.com",
+        "cusname": "Customer 32",
+        "roles": "Customer",
+        "phone": "08325440032",
+        "address": "Address 32",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 33,
+        "email": "user33@example.com",
+        "cusname": "Customer 33",
+        "roles": "Customer",
+        "phone": "08325440033",
+        "address": "Address 33",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 34,
+        "email": "user34@example.com",
+        "cusname": "Customer 34",
+        "roles": "Customer",
+        "phone": "08325440034",
+        "address": "Address 34",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 35,
+        "email": "user35@example.com",
+        "cusname": "Customer 35",
+        "roles": "Customer",
+        "phone": "08325440035",
+        "address": "Address 35",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 36,
+        "email": "user36@example.com",
+        "cusname": "Customer 36",
+        "roles": "Customer",
+        "phone": "08325440036",
+        "address": "Address 36",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 37,
+        "email": "user37@example.com",
+        "cusname": "Customer 37",
+        "roles": "Customer",
+        "phone": "08325440037",
+        "address": "Address 37",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 38,
+        "email": "user38@example.com",
+        "cusname": "Customer 38",
+        "roles": "Customer",
+        "phone": "08325440038",
+        "address": "Address 38",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 39,
+        "email": "user39@example.com",
+        "cusname": "Customer 39",
+        "roles": "Customer",
+        "phone": "08325440039",
+        "address": "Address 39",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 40,
+        "email": "user40@example.com",
+        "cusname": "Customer 40",
+        "roles": "Customer",
+        "phone": "08325440040",
+        "address": "Address 40",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 41,
+        "email": "user41@example.com",
+        "cusname": "Customer 41",
+        "roles": "Customer",
+        "phone": "08325440041",
+        "address": "Address 41",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 42,
+        "email": "user42@example.com",
+        "cusname": "Customer 42",
+        "roles": "Customer",
+        "phone": "08325440042",
+        "address": "Address 42",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 43,
+        "email": "user43@example.com",
+        "cusname": "Customer 43",
+        "roles": "Customer",
+        "phone": "08325440043",
+        "address": "Address 43",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 44,
+        "email": "user44@example.com",
+        "cusname": "Customer 44",
+        "roles": "Customer",
+        "phone": "08325440044",
+        "address": "Address 44",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 45,
+        "email": "user45@example.com",
+        "cusname": "Customer 45",
+        "roles": "Customer",
+        "phone": "08325440045",
+        "address": "Address 45",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 46,
+        "email": "user46@example.com",
+        "cusname": "Customer 46",
+        "roles": "Customer",
+        "phone": "08325440046",
+        "address": "Address 46",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 47,
+        "email": "user47@example.com",
+        "cusname": "Customer 47",
+        "roles": "Customer",
+        "phone": "08325440047",
+        "address": "Address 47",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 48,
+        "email": "user48@example.com",
+        "cusname": "Customer 48",
+        "roles": "Customer",
+        "phone": "08325440048",
+        "address": "Address 48",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 49,
+        "email": "user49@example.com",
+        "cusname": "Customer 49",
+        "roles": "Customer",
+        "phone": "08325440049",
+        "address": "Address 49",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 50,
+        "email": "user50@example.com",
+        "cusname": "Customer 50",
+        "roles": "Customer",
+        "phone": "08325440050",
+        "address": "Address 50",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 51,
+        "email": "user51@example.com",
+        "cusname": "Customer 51",
+        "roles": "Customer",
+        "phone": "08325440051",
+        "address": "Address 51",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 52,
+        "email": "user52@example.com",
+        "cusname": "Customer 52",
+        "roles": "Customer",
+        "phone": "08325440052",
+        "address": "Address 52",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 53,
+        "email": "user53@example.com",
+        "cusname": "Customer 53",
+        "roles": "Customer",
+        "phone": "08325440053",
+        "address": "Address 53",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 54,
+        "email": "user54@example.com",
+        "cusname": "Customer 54",
+        "roles": "Customer",
+        "phone": "08325440054",
+        "address": "Address 54",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 55,
+        "email": "user55@example.com",
+        "cusname": "Customer 55",
+        "roles": "Customer",
+        "phone": "08325440055",
+        "address": "Address 55",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 56,
+        "email": "user56@example.com",
+        "cusname": "Customer 56",
+        "roles": "Customer",
+        "phone": "08325440056",
+        "address": "Address 56",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 57,
+        "email": "user57@example.com",
+        "cusname": "Customer 57",
+        "roles": "Customer",
+        "phone": "08325440057",
+        "address": "Address 57",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 58,
+        "email": "user58@example.com",
+        "cusname": "Customer 58",
+        "roles": "Customer",
+        "phone": "08325440058",
+        "address": "Address 58",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 59,
+        "email": "user59@example.com",
+        "cusname": "Customer 59",
+        "roles": "Customer",
+        "phone": "08325440059",
+        "address": "Address 59",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 60,
+        "email": "user60@example.com",
+        "cusname": "Customer 60",
+        "roles": "Customer",
+        "phone": "08325440060",
+        "address": "Address 60",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 61,
+        "email": "user61@example.com",
+        "cusname": "Customer 61",
+        "roles": "Customer",
+        "phone": "08325440061",
+        "address": "Address 61",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 62,
+        "email": "user62@example.com",
+        "cusname": "Customer 62",
+        "roles": "Customer",
+        "phone": "08325440062",
+        "address": "Address 62",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 63,
+        "email": "user63@example.com",
+        "cusname": "Customer 63",
+        "roles": "Customer",
+        "phone": "08325440063",
+        "address": "Address 63",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 64,
+        "email": "user64@example.com",
+        "cusname": "Customer 64",
+        "roles": "Customer",
+        "phone": "08325440064",
+        "address": "Address 64",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 65,
+        "email": "user65@example.com",
+        "cusname": "Customer 65",
+        "roles": "Customer",
+        "phone": "08325440065",
+        "address": "Address 65",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 66,
+        "email": "user66@example.com",
+        "cusname": "Customer 66",
+        "roles": "Customer",
+        "phone": "08325440066",
+        "address": "Address 66",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 67,
+        "email": "user67@example.com",
+        "cusname": "Customer 67",
+        "roles": "Customer",
+        "phone": "08325440067",
+        "address": "Address 67",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 68,
+        "email": "user68@example.com",
+        "cusname": "Customer 68",
+        "roles": "Customer",
+        "phone": "08325440068",
+        "address": "Address 68",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 69,
+        "email": "user69@example.com",
+        "cusname": "Customer 69",
+        "roles": "Customer",
+        "phone": "08325440069",
+        "address": "Address 69",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 70,
+        "email": "user70@example.com",
+        "cusname": "Customer 70",
+        "roles": "Customer",
+        "phone": "08325440070",
+        "address": "Address 70",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 71,
+        "email": "user71@example.com",
+        "cusname": "Customer 71",
+        "roles": "Customer",
+        "phone": "08325440071",
+        "address": "Address 71",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 72,
+        "email": "user72@example.com",
+        "cusname": "Customer 72",
+        "roles": "Customer",
+        "phone": "08325440072",
+        "address": "Address 72",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 73,
+        "email": "user73@example.com",
+        "cusname": "Customer 73",
+        "roles": "Customer",
+        "phone": "08325440073",
+        "address": "Address 73",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 74,
+        "email": "user74@example.com",
+        "cusname": "Customer 74",
+        "roles": "Customer",
+        "phone": "08325440074",
+        "address": "Address 74",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 75,
+        "email": "user75@example.com",
+        "cusname": "Customer 75",
+        "roles": "Customer",
+        "phone": "08325440075",
+        "address": "Address 75",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 76,
+        "email": "user76@example.com",
+        "cusname": "Customer 76",
+        "roles": "Customer",
+        "phone": "08325440076",
+        "address": "Address 76",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 77,
+        "email": "user77@example.com",
+        "cusname": "Customer 77",
+        "roles": "Customer",
+        "phone": "08325440077",
+        "address": "Address 77",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 78,
+        "email": "user78@example.com",
+        "cusname": "Customer 78",
+        "roles": "Customer",
+        "phone": "08325440078",
+        "address": "Address 78",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 79,
+        "email": "user79@example.com",
+        "cusname": "Customer 79",
+        "roles": "Customer",
+        "phone": "08325440079",
+        "address": "Address 79",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 80,
+        "email": "user80@example.com",
+        "cusname": "Customer 80",
+        "roles": "Customer",
+        "phone": "08325440080",
+        "address": "Address 80",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 81,
+        "email": "user81@example.com",
+        "cusname": "Customer 81",
+        "roles": "Customer",
+        "phone": "08325440081",
+        "address": "Address 81",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 82,
+        "email": "user82@example.com",
+        "cusname": "Customer 82",
+        "roles": "Customer",
+        "phone": "08325440082",
+        "address": "Address 82",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 83,
+        "email": "user83@example.com",
+        "cusname": "Customer 83",
+        "roles": "Customer",
+        "phone": "08325440083",
+        "address": "Address 83",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 84,
+        "email": "user84@example.com",
+        "cusname": "Customer 84",
+        "roles": "Customer",
+        "phone": "08325440084",
+        "address": "Address 84",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 85,
+        "email": "user85@example.com",
+        "cusname": "Customer 85",
+        "roles": "Customer",
+        "phone": "08325440085",
+        "address": "Address 85",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 86,
+        "email": "user86@example.com",
+        "cusname": "Customer 86",
+        "roles": "Customer",
+        "phone": "08325440086",
+        "address": "Address 86",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 87,
+        "email": "user87@example.com",
+        "cusname": "Customer 87",
+        "roles": "Customer",
+        "phone": "08325440087",
+        "address": "Address 87",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 88,
+        "email": "user88@example.com",
+        "cusname": "Customer 88",
+        "roles": "Customer",
+        "phone": "08325440088",
+        "address": "Address 88",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 89,
+        "email": "user89@example.com",
+        "cusname": "Customer 89",
+        "roles": "Customer",
+        "phone": "08325440089",
+        "address": "Address 89",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 90,
+        "email": "user90@example.com",
+        "cusname": "Customer 90",
+        "roles": "Customer",
+        "phone": "08325440090",
+        "address": "Address 90",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 91,
+        "email": "user91@example.com",
+        "cusname": "Customer 91",
+        "roles": "Customer",
+        "phone": "08325440091",
+        "address": "Address 91",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 92,
+        "email": "user92@example.com",
+        "cusname": "Customer 92",
+        "roles": "Customer",
+        "phone": "08325440092",
+        "address": "Address 92",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 93,
+        "email": "user93@example.com",
+        "cusname": "Customer 93",
+        "roles": "Customer",
+        "phone": "08325440093",
+        "address": "Address 93",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 94,
+        "email": "user94@example.com",
+        "cusname": "Customer 94",
+        "roles": "Customer",
+        "phone": "08325440094",
+        "address": "Address 94",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 95,
+        "email": "user95@example.com",
+        "cusname": "Customer 95",
+        "roles": "Customer",
+        "phone": "08325440095",
+        "address": "Address 95",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 96,
+        "email": "user96@example.com",
+        "cusname": "Customer 96",
+        "roles": "Customer",
+        "phone": "08325440096",
+        "address": "Address 96",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 97,
+        "email": "user97@example.com",
+        "cusname": "Customer 97",
+        "roles": "Customer",
+        "phone": "08325440097",
+        "address": "Address 97",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 98,
+        "email": "user98@example.com",
+        "cusname": "Customer 98",
+        "roles": "Customer",
+        "phone": "08325440098",
+        "address": "Address 98",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 99,
+        "email": "user99@example.com",
+        "cusname": "Customer 99",
+        "roles": "Customer",
+        "phone": "08325440099",
+        "address": "Address 99",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    },
+    {
+        "cusid": 100,
+        "email": "user100@example.com",
+        "cusname": "Customer 100",
+        "roles": "Customer",
+        "phone": "08325440100",
+        "address": "Address 100",
+        "pwd": "$2b$12$ngiqhIE.zOZpc8uUm7dcseODRnyVlTQv27zYVYOrAoIznpB6NLcty"
+    }
+]

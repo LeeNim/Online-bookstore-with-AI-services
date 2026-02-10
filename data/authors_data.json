@@ -1,0 +1,778 @@
+[
+    {
+        "ID": 1,
+        "Name": "Jules Verne"
+    },
+    {
+        "ID": 2,
+        "Name": "Ernest Hemingway"
+    },
+    {
+        "ID": 3,
+        "Name": "Franz Kafka"
+    },
+    {
+        "ID": 4,
+        "Name": "J M Coetzee"
+    },
+    {
+        "ID": 5,
+        "Name": "Arthur Conan Doyle"
+    },
+    {
+        "ID": 6,
+        "Name": "Vasil Bykau"
+    },
+    {
+        "ID": 7,
+        "Name": "Homer"
+    },
+    {
+        "ID": 8,
+        "Name": "\uc874 \uc2a4\ud29c\uc5b4\ud2b8 \ubc00(John Stuart Mill, 1806~1873)"
+    },
+    {
+        "ID": 9,
+        "Name": "Paul Auster"
+    },
+    {
+        "ID": 10,
+        "Name": "John Clellon Holmes"
+    },
+    {
+        "ID": 11,
+        "Name": "Mark Twain"
+    },
+    {
+        "ID": 12,
+        "Name": "Hermann Broch"
+    },
+    {
+        "ID": 13,
+        "Name": "Jessica Townsend"
+    },
+    {
+        "ID": 14,
+        "Name": "Daniel Goleman"
+    },
+    {
+        "ID": 15,
+        "Name": "Richard J. Davidson"
+    },
+    {
+        "ID": 16,
+        "Name": "Walter Isaacson"
+    },
+    {
+        "ID": 17,
+        "Name": "S. George Philander"
+    },
+    {
+        "ID": 18,
+        "Name": "Chanda Prescod-Weinstein"
+    },
+    {
+        "ID": 19,
+        "Name": "Robert B. Heimann"
+    },
+    {
+        "ID": 20,
+        "Name": "Paul James"
+    },
+    {
+        "ID": 21,
+        "Name": "Andrew Hinde"
+    },
+    {
+        "ID": 22,
+        "Name": "J. Clayton"
+    },
+    {
+        "ID": 23,
+        "Name": "C. Dennis"
+    },
+    {
+        "ID": 24,
+        "Name": "Peter T. Landsberg"
+    },
+    {
+        "ID": 25,
+        "Name": "Michael Shermer"
+    },
+    {
+        "ID": 26,
+        "Name": "Unknown"
+    },
+    {
+        "ID": 27,
+        "Name": "Manuel Pardo-de-Santayana"
+    },
+    {
+        "ID": 28,
+        "Name": "Andrea Pieroni"
+    },
+    {
+        "ID": 29,
+        "Name": "Rajindra K. Puri"
+    },
+    {
+        "ID": 30,
+        "Name": "Philip Freeman"
+    },
+    {
+        "ID": 31,
+        "Name": "NA NA"
+    },
+    {
+        "ID": 32,
+        "Name": "Sebouh Aslanian"
+    },
+    {
+        "ID": 33,
+        "Name": "Karl-Heinz Frieser"
+    },
+    {
+        "ID": 34,
+        "Name": "Giancarlo Casale"
+    },
+    {
+        "ID": 35,
+        "Name": "Serhii Plokhy"
+    },
+    {
+        "ID": 36,
+        "Name": "Alaine Polcz"
+    },
+    {
+        "ID": 37,
+        "Name": "Thomas H. Johnson"
+    },
+    {
+        "ID": 38,
+        "Name": "Ludwig W. Adamec"
+    },
+    {
+        "ID": 39,
+        "Name": "Ronald Herbert Sack"
+    },
+    {
+        "ID": 40,
+        "Name": "Suetonius"
+    },
+    {
+        "ID": 41,
+        "Name": "Tim Whitmarsh"
+    },
+    {
+        "ID": 42,
+        "Name": "Sumathi Ramaswamy"
+    },
+    {
+        "ID": 43,
+        "Name": "Amos Oz"
+    },
+    {
+        "ID": 44,
+        "Name": "Aristotle"
+    },
+    {
+        "ID": 45,
+        "Name": "Richard J. Evans"
+    },
+    {
+        "ID": 46,
+        "Name": "Chris McNab"
+    },
+    {
+        "ID": 47,
+        "Name": "Martin J Dougherty"
+    },
+    {
+        "ID": 48,
+        "Name": "Carly Phillips"
+    },
+    {
+        "ID": 49,
+        "Name": "Alasdair MacIntyre"
+    },
+    {
+        "ID": 50,
+        "Name": "Friedrich Nietzsche"
+    },
+    {
+        "ID": 51,
+        "Name": "Carl Schmitt"
+    },
+    {
+        "ID": 52,
+        "Name": "Lucius Annaeus Seneca"
+    },
+    {
+        "ID": 53,
+        "Name": "Will Durant"
+    },
+    {
+        "ID": 54,
+        "Name": "John Stuart Mill"
+    },
+    {
+        "ID": 55,
+        "Name": "Harriet Taylor Mill"
+    },
+    {
+        "ID": 56,
+        "Name": "Gordon Marino"
+    },
+    {
+        "ID": 57,
+        "Name": "Graham Oppy"
+    },
+    {
+        "ID": 58,
+        "Name": "Martin Heidegger"
+    },
+    {
+        "ID": 59,
+        "Name": "H. B. G. Casimir"
+    },
+    {
+        "ID": 60,
+        "Name": "Hendrik Brugt Gerhard Casimir"
+    },
+    {
+        "ID": 61,
+        "Name": "Gerard O'Regan"
+    },
+    {
+        "ID": 62,
+        "Name": "J. Robert Oppenheimer"
+    },
+    {
+        "ID": 63,
+        "Name": "Cordula Brand"
+    },
+    {
+        "ID": 64,
+        "Name": "Sarah Maltby"
+    },
+    {
+        "ID": 65,
+        "Name": "Richard Cheston"
+    },
+    {
+        "ID": 66,
+        "Name": "Gary Christopher"
+    },
+    {
+        "ID": 67,
+        "Name": "Brendan Gough"
+    },
+    {
+        "ID": 68,
+        "Name": "Betsy Ng"
+    },
+    {
+        "ID": 69,
+        "Name": "Gloria Ho"
+    },
+    {
+        "ID": 70,
+        "Name": "Neil O'Hara"
+    },
+    {
+        "ID": 71,
+        "Name": "Russell Delderfield"
+    },
+    {
+        "ID": 72,
+        "Name": "Maurizio Pompili"
+    },
+    {
+        "ID": 73,
+        "Name": "Graham Passmore"
+    },
+    {
+        "ID": 74,
+        "Name": "Amanda Turner"
+    },
+    {
+        "ID": 75,
+        "Name": "Julie Prescott"
+    },
+    {
+        "ID": 76,
+        "Name": "Mark Schweda"
+    },
+    {
+        "ID": 77,
+        "Name": "Michael Coors"
+    },
+    {
+        "ID": 78,
+        "Name": "Claudia Bozzaro"
+    },
+    {
+        "ID": 79,
+        "Name": "Jim Dator"
+    },
+    {
+        "ID": 80,
+        "Name": "Yochai Ataria"
+    },
+    {
+        "ID": 81,
+        "Name": "Naomi Zack"
+    },
+    {
+        "ID": 82,
+        "Name": "Ulrich Steinvorth"
+    },
+    {
+        "ID": 83,
+        "Name": "Paul Rhodes"
+    },
+    {
+        "ID": 84,
+        "Name": "Lauren Swayne Barthold"
+    },
+    {
+        "ID": 85,
+        "Name": "Fr\u00e9d\u00e9ric Guay"
+    },
+    {
+        "ID": 86,
+        "Name": "Herbert Marsh"
+    },
+    {
+        "ID": 87,
+        "Name": "Dennis M. McInerney"
+    },
+    {
+        "ID": 88,
+        "Name": "Rhonda G. Craven"
+    },
+    {
+        "ID": 89,
+        "Name": "Jos\u00e9 A. Haro"
+    },
+    {
+        "ID": 90,
+        "Name": "William H. Koch"
+    },
+    {
+        "ID": 91,
+        "Name": "Patrick Kiernan"
+    },
+    {
+        "ID": 92,
+        "Name": "Andrew Hunt"
+    },
+    {
+        "ID": 93,
+        "Name": "David Thomas"
+    },
+    {
+        "ID": 94,
+        "Name": "Andreas C. M\u00fcller"
+    },
+    {
+        "ID": 95,
+        "Name": "Sarah Guido"
+    },
+    {
+        "ID": 96,
+        "Name": "Tomas Akenine-M\u00f6ller"
+    },
+    {
+        "ID": 97,
+        "Name": "Eric Haines"
+    },
+    {
+        "ID": 98,
+        "Name": "Naty Hoffman"
+    },
+    {
+        "ID": 99,
+        "Name": "Marco Russo"
+    },
+    {
+        "ID": 100,
+        "Name": "Alberto Ferrari"
+    },
+    {
+        "ID": 101,
+        "Name": "W. Richard Stevens"
+    },
+    {
+        "ID": 102,
+        "Name": "Stephen A. Rago"
+    },
+    {
+        "ID": 103,
+        "Name": "Henri Cohen"
+    },
+    {
+        "ID": 104,
+        "Name": "Francesco Ricci"
+    },
+    {
+        "ID": 105,
+        "Name": "Lior Rokach"
+    },
+    {
+        "ID": 106,
+        "Name": "Bracha Shapira"
+    },
+    {
+        "ID": 107,
+        "Name": "Paul B. Kantor"
+    },
+    {
+        "ID": 108,
+        "Name": "Andrew S. Goudie"
+    },
+    {
+        "ID": 109,
+        "Name": "Jean Gallier"
+    },
+    {
+        "ID": 110,
+        "Name": "Marc Lankhorst"
+    },
+    {
+        "ID": 111,
+        "Name": "Jesper Juul"
+    },
+    {
+        "ID": 112,
+        "Name": "Edmund K. Burke"
+    },
+    {
+        "ID": 113,
+        "Name": "Graham Kendall"
+    },
+    {
+        "ID": 114,
+        "Name": "Frederick P. Brooks Jr."
+    },
+    {
+        "ID": 115,
+        "Name": "Simon Harris"
+    },
+    {
+        "ID": 116,
+        "Name": "James Ross"
+    },
+    {
+        "ID": 117,
+        "Name": "Raymond F. Paloutzian"
+    },
+    {
+        "ID": 118,
+        "Name": "Crystal L. Park"
+    },
+    {
+        "ID": 119,
+        "Name": "Larry S. McDonald"
+    },
+    {
+        "ID": 120,
+        "Name": "Elizabeth MacKinlay"
+    },
+    {
+        "ID": 121,
+        "Name": "Ann Harrington"
+    },
+    {
+        "ID": 122,
+        "Name": "Edward B. Davis"
+    },
+    {
+        "ID": 123,
+        "Name": "Everett L. Worthington Jr."
+    },
+    {
+        "ID": 124,
+        "Name": "Sarah A. Schnitker"
+    },
+    {
+        "ID": 125,
+        "Name": "'H' Patten"
+    },
+    {
+        "ID": 126,
+        "Name": "William F. Kraft"
+    },
+    {
+        "ID": 127,
+        "Name": "Susan H. Mcfadden"
+    },
+    {
+        "ID": 128,
+        "Name": "Mark Brennan"
+    },
+    {
+        "ID": 129,
+        "Name": "Heinz Streib"
+    },
+    {
+        "ID": 130,
+        "Name": "Ralph W. Hood, Jr."
+    },
+    {
+        "ID": 131,
+        "Name": "Charles E. Curran"
+    },
+    {
+        "ID": 132,
+        "Name": "Oliver Morgan"
+    },
+    {
+        "ID": 133,
+        "Name": "Philip Brownell, MDiv, PsyD"
+    },
+    {
+        "ID": 134,
+        "Name": "C. Stephen Evans"
+    },
+    {
+        "ID": 135,
+        "Name": "Kevin S. Seybold"
+    },
+    {
+        "ID": 136,
+        "Name": "Fraser Watts"
+    },
+    {
+        "ID": 137,
+        "Name": "Elizabeth A. Maynard, PhD"
+    },
+    {
+        "ID": 138,
+        "Name": "Jill L. Snodgrass, PhD"
+    },
+    {
+        "ID": 139,
+        "Name": "Dennis Hiebert"
+    },
+    {
+        "ID": 140,
+        "Name": "Brendan Hyde"
+    },
+    {
+        "ID": 141,
+        "Name": "Larry Culliford"
+    },
+    {
+        "ID": 142,
+        "Name": "Pehr Granqvist"
+    },
+    {
+        "ID": 143,
+        "Name": "Thema Bryant-Davis"
+    },
+    {
+        "ID": 144,
+        "Name": "Asuncion Miteria Austria"
+    },
+    {
+        "ID": 145,
+        "Name": "Debra M. Kawahara"
+    },
+    {
+        "ID": 146,
+        "Name": "Diane J. Willis Ph.D."
+    },
+    {
+        "ID": 147,
+        "Name": "Rebecca L. Spang"
+    },
+    {
+        "ID": 148,
+        "Name": "Dan Barber"
+    },
+    {
+        "ID": 149,
+        "Name": "Patrick E. McGovern"
+    },
+    {
+        "ID": 150,
+        "Name": "Hilary Boynton"
+    },
+    {
+        "ID": 151,
+        "Name": "Mary Brackett"
+    },
+    {
+        "ID": 152,
+        "Name": "Jennifer McLagan"
+    },
+    {
+        "ID": 153,
+        "Name": "Ursula Heinzelmann"
+    },
+    {
+        "ID": 154,
+        "Name": "Fannie Merritt Farmer"
+    },
+    {
+        "ID": 155,
+        "Name": "Marie Tourell S\u00f8derberg"
+    },
+    {
+        "ID": 156,
+        "Name": "Maria Emmerich"
+    },
+    {
+        "ID": 157,
+        "Name": "Oscar Wilde"
+    },
+    {
+        "ID": 158,
+        "Name": "Andrew Dalby"
+    },
+    {
+        "ID": 159,
+        "Name": "Kristin Hoffman"
+    },
+    {
+        "ID": 160,
+        "Name": "Bruce Kraig"
+    },
+    {
+        "ID": 161,
+        "Name": "Colleen Taylor Sen Ph.D."
+    },
+    {
+        "ID": 162,
+        "Name": "Alex Hoffler"
+    },
+    {
+        "ID": 163,
+        "Name": "Stacey O'Gorman"
+    },
+    {
+        "ID": 164,
+        "Name": "Ovid"
+    },
+    {
+        "ID": 165,
+        "Name": "Aeschylus"
+    },
+    {
+        "ID": 166,
+        "Name": "Rainer Maria Rilke"
+    },
+    {
+        "ID": 167,
+        "Name": "Kahlil Gibran"
+    },
+    {
+        "ID": 168,
+        "Name": "Melody Godfred"
+    },
+    {
+        "ID": 169,
+        "Name": "Michael Mason"
+    },
+    {
+        "ID": 170,
+        "Name": "William Blake"
+    },
+    {
+        "ID": 171,
+        "Name": "Edith Wharton"
+    },
+    {
+        "ID": 172,
+        "Name": "Kabir"
+    },
+    {
+        "ID": 173,
+        "Name": "A. Hehir"
+    },
+    {
+        "ID": 174,
+        "Name": "R. Murray"
+    },
+    {
+        "ID": 175,
+        "Name": "Susan Hayter"
+    },
+    {
+        "ID": 176,
+        "Name": "Lorne Neudorf"
+    },
+    {
+        "ID": 177,
+        "Name": "Albert Fiadjoe"
+    },
+    {
+        "ID": 178,
+        "Name": "Duncan Kennedy"
+    },
+    {
+        "ID": 179,
+        "Name": "Hugo Grotius"
+    },
+    {
+        "ID": 180,
+        "Name": "Leslie Johns"
+    },
+    {
+        "ID": 181,
+        "Name": "Amos J. Peaslee"
+    },
+    {
+        "ID": 182,
+        "Name": "L. Oppenheim"
+    },
+    {
+        "ID": 183,
+        "Name": "Brian D. Lepard"
+    },
+    {
+        "ID": 184,
+        "Name": "Michael Wendler"
+    },
+    {
+        "ID": 185,
+        "Name": "Bernd Tremml"
+    },
+    {
+        "ID": 186,
+        "Name": "Bernard Buecker"
+    },
+    {
+        "ID": 187,
+        "Name": "Daniel Klein"
+    },
+    {
+        "ID": 188,
+        "Name": "Mar\u00eda P\u00eda Carazo"
+    },
+    {
+        "ID": 189,
+        "Name": "Meinhard Doelle"
+    },
+    {
+        "ID": 190,
+        "Name": "Jane Bulmer"
+    },
+    {
+        "ID": 191,
+        "Name": "Andrew Higham"
+    },
+    {
+        "ID": 192,
+        "Name": "Neil Boister"
+    },
+    {
+        "ID": 193,
+        "Name": "Hugh Thirlway"
+    },
+    {
+        "ID": 194,
+        "Name": "Kyriaki Noussia"
+    }
+]

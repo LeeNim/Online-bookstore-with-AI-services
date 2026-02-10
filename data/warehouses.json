@@ -1,0 +1,12 @@
+[
+    {
+        "whid": 1,
+        "phone": "1234567890",
+        "address": "123 Warehouse St, City A"
+    },
+    {
+        "whid": 2,
+        "phone": "0987654321",
+        "address": "456 Depot Rd, City B"
+    }
+]

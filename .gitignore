@@ -1,0 +1,22 @@
+
+# .gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Distributed data and models
+*.db
+*.sqlite3
+data/*.json  # Excluding data files if they are large or sensitive, but user said "upload project", usually implies source. 
+# Wait, user said "host backend, kể cả database". So maybe I should include the json seeds? 
+# I will include json files as they seem like seed/config data. I will exclude larger dumps or binary data if any.
+# User said "Không up các file docx và pdf".
+*.docx
+*.pdf
+*.log
